@@ -1,0 +1,2 @@
+"""Local Discord event coordinator."""
+
