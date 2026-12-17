@@ -84,3 +84,9 @@ python main.py
 The first run opens a Google sign-in and consent page. After approval, `token.json` is created locally. Both credential files are ignored by Git. The bot fetches upcoming events from the primary calendar every five minutes. All-day Google events are treated as starting at 09:00 local time for Discord reminders.
 
 To disconnect Google Calendar, stop the app and remove `token.json` and `credentials.json`.
+
+<img width="1176" height="887" alt="image" src="https://github.com/user-attachments/assets/eb830e37-77bb-41af-b79a-98bca4609d45" />
+
+
+<img width="602" height="87" alt="image" src="https://github.com/user-attachments/assets/d1b8e1fd-3274-4bd4-80c1-44c6bf841fcf" />
+
